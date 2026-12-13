@@ -1,0 +1,15 @@
+[project]
+name = "watchtime-ranking"
+version = "0.1.0"
+description = "Short-video watch-time prediction and ranking system on KuaiRand"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 120
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
